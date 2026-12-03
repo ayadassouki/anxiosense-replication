@@ -1,5 +1,12 @@
 # Model-invalid output audit — AnxioSense publication experiments
 
+**Version 2 (complete coverage), 2026-09-25.** Supersedes the partial version of the same date, which could
+inspect only 937 of 1,986 records. Section L lists every headline finding that changed.
+
+**Status:** READ-ONLY audit. No code, result, parser, prompt, raw file or frozen artifact was modified. No
+experiment was rerun and no model API was called. No output was repaired and then scored: the recoverability
+fields are descriptive and sit *beside* the frozen result, never in place of it.
+
 **Coverage: 1,986 of 1,986 (100%).** Every model-invalid record in the frozen grid is classified from its own
 raw terminal attempt. There are no `RAW_UNAVAILABLE` rows.
 
