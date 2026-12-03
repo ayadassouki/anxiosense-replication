@@ -298,6 +298,16 @@ Package-specific validation information is available in each package's `VALIDATI
 7. The RQ3 prompting-strategy inferential analysis is **post-hoc/exploratory**.
 8. Invalid-output behavior is analyzed explicitly rather than silently removing invalid predictions from the evaluation.
 
+
+### Known Anomalies
+
+The following run-level anomalies are preserved, not corrected. Full details are in `descriptive_2026-09-21/ISSUES_FOR_AUDIT.md`.
+
+1. **Phi-4 / GoEmotions / one-shot-CoT, run 5.** 271 of 622 attributable outputs were invalid, compared with 49–66 in runs 1–4, mostly empty JSON objects (`{}`). Effective accuracy for that run fell to 0.4486, while macro-F1 among valid predictions rose to 0.6231 (a selection effect). This single run accounts for the configuration's large standard deviations (effective accuracy SD 0.1258) and for the disagreement between the primary permutation tests and the secondary McNemar tests on the three Phi-4 GoEmotions prompting-strategy contrasts.
+2. **Qwen3.5 27B / GoEmotions / one-shot-CoT.** All five runs produced identical metrics (SD 0.0000). Each run consisted of separate API calls in distinct time windows, not cached responses. Run-to-run SDs therefore understate sampling uncertainty for Qwen.
+3. **GoEmotions anxiety class.** Only 6 of the 622 attributable items carry the anxiety label, so per-class and macro-F1 estimates involving this class are imprecise.
+4. **Majority baseline values.** `ISSUES_FOR_AUDIT.md` reports the GoEmotions baseline on all 623 scorable items (0.7817). The inferential analyses and the manuscript use the 622 attributable items, after excluding one safety-intercepted item (0.7830). Likewise for Dreaddit: 0.5161 on 715 items, 0.5079 on the 699 attributable items.
+5. **Llama 4 Scout / Dreaddit latency.** All three configurations ran while another job was active on the same machine (overlap share 0.82, 1.00 and 1.00), so their response times are not directly comparable with the other models.
 ---
 
 ## AI-Assistance Disclosure
