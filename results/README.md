@@ -226,7 +226,9 @@ Conditional accuracy measures accuracy only among outputs that could be evaluate
 
 ### Macro-F1
 
-Macro-F1 is the unweighted mean of the per-class F1 scores over the fixed class set. It is reported alongside accuracy because overall accuracy can obscure differences in performance across classes, particularly when class frequencies are imbalanced.
+Macro-F1 is the unweighted mean of the per-class F1 scores over the fixed class set, calculated from valid predictions only (MetricPolicy 1.0.0, `evaluation/publication_experiments/runner/metrics.py`). Invalid outputs therefore do not enter the macro-F1 calculation, whereas effective accuracy counts them as incorrect. It is reported alongside accuracy because overall accuracy can obscure differences in performance across classes, particularly when class frequencies are imbalanced.
+
+**Clarification.** In `rq3_strategy_inference_2026-09-25/RQ3_STRATEGY_INFERENCE_REPORT.md` (line 28) and `RQ3_SAP_ADDENDUM.md` (line 64), the statement that the analysis is "not conditioned on valid outputs" refers to the item set and to effective accuracy, where an invalid output counts as incorrect. It does not apply to macro-F1, which is calculated from valid predictions only, as stated above. Those two files are left unchanged so that they still match their recorded hashes (`PREREGISTRATION_FREEZE.json` and `CHECKSUMS.sha256`).
 
 ### Precision and Recall
 
