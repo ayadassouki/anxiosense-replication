@@ -93,7 +93,7 @@ Three prompting strategies were evaluated:
 
 The experiments used two datasets:
 
-- **Dreaddit** — binary distress classification
+- **Dreaddit** — binary stress classification
 - **GoEmotions subset** — five-class emotion classification
 
 Each model and prompting-strategy configuration was evaluated across five runs.
@@ -108,9 +108,9 @@ The experimental portion of the project investigates three main questions.
 
 How does classification performance differ between the evaluated large language models?
 
-### RQ2 — Reliability and Failure Behaviour
+### RQ2 — Performance Relative to Majority-Class Baselines
 
-How reliably do the models produce valid and usable outputs across repeated runs?
+How does classification performance compare with majority-class baselines on Dreaddit and GoEmotions?
 
 ### RQ3 — Prompting Strategy
 
