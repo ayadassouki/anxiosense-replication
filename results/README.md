@@ -285,6 +285,7 @@ The analyses were designed as read-only reporting and audit layers over the froz
 Package-specific validation information is available in each package's `VALIDATION.md` and `CHECKSUMS.sha256` files.
 
 ---
+**Checksum update (2026-12).** After the result packages were frozen, four human-readable summary files were edited for presentation (formatting, added key observations, and a rewritten summary): `final_rq_results_2026-09-25/FINAL_RESULTS_SUMMARY.md`, `unified_results_tables_2026-09-25/tables/unified_dreaddit.md`, `unified_results_tables_2026-09-25/tables/unified_goemotions.md`, and `invalid_output_audit_2026-09-25/invalid_output_audit_report.md`. Their entries in the corresponding `CHECKSUMS.sha256` files were updated accordingly. No data file, table CSV, code file, or frozen analysis input was changed, and the original versions remain available in the Git history.
 
 ## Important Interpretation Notes
 
