@@ -67,27 +67,43 @@ For Dreaddit Gemma, `pub_011_dreaddit_gemma_coreweave` supplies 14 cells. Its `o
 
 The authoritative composition and validation record is:
 
-`evaluation/publication_experiments/results/descriptive_2026-09-21/frozen_grid_manifest.json`
+`results/descriptive_2026-09-21/frozen_grid_manifest_public.json`
+
+This is the sanitized public version of the frozen grid manifest. The full manifest contains machine-specific paths and is retained privately (see `PROVENANCE.md` and `results/DISTRIBUTION_NOTE.md`).
 
 Historical or superseded configuration files may remain in the repository and should not be interpreted as part of the authoritative final grid solely from their `pub_*` filename.
 
-## Analysis Artifacts
+All analysis artifacts are located in the top-level `results/` directory. The folder `evaluation/publication_experiments/results/` is a partial historical copy and should not be used.
 
 Final descriptive artifacts are located in:
 
-`evaluation/publication_experiments/results/descriptive_2026-09-21/`
+`results/descriptive_2026-09-21/`
+
+The frozen analysis input is `authoritative_records.jsonl`. Aggregate and per-run results, cell metrics, the public frozen grid manifest, and the composition scripts are included alongside it. Known run-level anomalies are documented in `ISSUES_FOR_AUDIT.md`.
 
 The frozen analysis input is `authoritative_records.jsonl`. Aggregate and per-run results, cell metrics, the frozen grid manifest, and the composition scripts are included alongside it.
 
-Inferential analysis materials are located in:
+Inferential analysis materials for RQ1 and RQ2 are located in:
 
-`evaluation/publication_experiments/results/inferential_2026-09-21/`
+`results/inferential_2026-09-21/`
 
 These include the statistical analysis plan, analysis code, configuration-level and pairwise result tables, bootstrap and permutation replicate files, and an independent verification script and verification result.
 
 The inferential procedure uses 4,000 paired item-cluster bootstrap replicates and 10,000 paired item-level permutation replicates. Exact McNemar tests are included as secondary analyses, with Holm correction for the specified multiple-comparison families.
 
 ## Scope
+
+Prompting-strategy analysis materials for RQ3 (manuscript Table 11) are located in:
+
+`results/rq3_strategy_inference_2026-09-25/`
+
+These include the RQ3 analysis plan addendum, the pre-registration freeze record, input hashes, analysis code, replicate files, result tables for all 60 within-model contrasts, and validation results. This analysis was specified after the descriptive results were known and is reported as post-hoc/exploratory.
+
+Additional result packages:
+
+- `results/final_rq_results_2026-09-25/` — consolidated RQ1–RQ3 result summaries, latency analysis, and result provenance
+- `results/invalid_output_audit_2026-09-25/` — classification of all 1,986 invalid model outputs by failure category
+- `results/unified_results_tables_2026-09-25/` — combined performance and response-time tables, and per-class precision, recall and F1 (`tables/per_class_supplement.csv`)
 
 This branch provides the frozen inputs, authoritative publication configurations, evaluation code, descriptive analysis artifacts, inferential analysis artifacts, and verification materials required to inspect the final RQ1–RQ3 publication evaluation.
 
