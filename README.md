@@ -146,6 +146,7 @@ anxiosense-replication/
 ├── README.md            # Project overview
 ├── REPLICATION.md       # Experiment reproduction instructions
 └── PROVENANCE.md        # Experiment provenance information
+- `expert_evaluation/`: Expert assessment instructions, scoring rubric, and detailed expert evaluation results (RQ4–RQ5).
 ```
 
 ## Experimental Results
