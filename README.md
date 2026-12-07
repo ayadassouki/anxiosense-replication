@@ -148,7 +148,11 @@ anxiosense-replication/
 ├── README.md            # Project overview
 ├── REPLICATION.md       # Experiment reproduction instructions
 └── PROVENANCE.md        # Experiment provenance information
+
+**Supplementary materials**
+
 - `expert_evaluation/`: Expert assessment instructions, scoring rubric, and detailed expert evaluation results (RQ4–RQ5).
+- `safety_patterns/`: Supplementary Table A1, describing the 33 crisis-language patterns used by the safety check.
 ```
 
 ## Experimental Results
